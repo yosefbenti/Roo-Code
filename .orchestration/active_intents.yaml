@@ -1,0 +1,130 @@
+active_intents:
+  - id: "INT-001"
+    name: "Test Command Integration"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/command-integration.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-002"
+    name: "Test Command Mentions"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/command-mentions.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-003"
+    name: "Test Commands"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/commands.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-004"
+    name: "Test Delegation Events"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/delegation-events.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-005"
+    name: "Test Distribution of Assets"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/dist_assets.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-006"
+    name: "Test Extension Behavior"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/extension.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-007"
+    name: "Test History Resume Delegation"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/history-resume-delegation.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-008"
+    name: "Test Migrate Settings"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/migrateSettings.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-009"
+    name: "Test Nested Delegation Resume"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/nested-delegation-resume.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-010"
+    name: "Test New Task Delegation"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/new-task-delegation.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-011"
+    name: "Test Provider Delegation"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/provider-delegation.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-012"
+    name: "Test Remove Cline From Stack Delegation"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/removeClineFromStack-delegation.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
+
+  - id: "INT-013"
+    name: "Test Single Open Invariant"
+    status: "IN_PROGRESS"
+    owned_scope:
+      - "src/__tests__/single-open-invariant.spec.ts"
+    constraints:
+      - "Do not modify unrelated files"
+    acceptance_criteria:
+      - "Test file runs successfully"
